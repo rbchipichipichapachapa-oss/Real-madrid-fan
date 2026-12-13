@@ -1,5 +1,32 @@
 [
   {
+    "title": "Barca macht halbes Dutzend voll",
+    "description": null,
+    "url": "https://sport.orf.at/stories/3166237/",
+    "publishedAt": "2026-12-12T19:41:36Z",
+    "source": {
+      "name": "Sport.orf.at"
+    }
+  },
+  {
+    "title": "Fußball in Spanien: Auch Adeyemi trifft: Barcelona siegt 6:0 beim Aufsteiger",
+    "description": "Der FC Barcelona fegt Malaga vom Platz, Raphinha trifft schon zum 22. Mal in dieser Saison: Der Vorsprung der Katalanen in der Liga ist groß - können die Verfolger kontern?",
+    "url": "https://www.tagesspiegel.de/sport/dpa-fussball-in-spanien-auch-adeyemi-trifft-barcelona-siegt-60-beim-aufsteiger-16401231.html",
+    "publishedAt": "2026-12-12T19:35:23Z",
+    "source": {
+      "name": "Der Tagesspiegel"
+    }
+  },
+  {
+    "title": "Er wollte Katalonien von Spanien loslösen, nun kehrt Carles Puigdemont nach neun Jahren im Exil zurück",
+    "description": "Der damalige katalanische Regierungschef rief nach einem verbotenen Referendum die Unabhängigkeit seiner Region aus – und floh dann nach Belgien. Jetzt feiern Tausende Anhänger die Rückkehr des Separatisten in Barcelona.",
+    "url": "https://www.nzz.ch/international/er-wollte-katalonien-von-spanien-losloesen-nun-kehrt-carles-puigdemont-nach-neun-jahren-im-exil-zurueck-ld.10089837",
+    "publishedAt": "2026-12-12T17:27:39Z",
+    "source": {
+      "name": "Www.nzz.ch"
+    }
+  },
+  {
     "title": "Es ist nicht Real! - Dieser Verein ist die größte Olise-Gefahr für Bayern",
     "description": "Es ist nicht Real Madrid! BILD enthüllt, welcher Verein dem FC Bayern bei Michael Olise gefährlich werden könnte.",
     "url": "https://www.bild.de/sport/fussball/fc-bayern-nicht-real-dieser-verein-ist-die-groesste-olise-gefahr-fuer-bayern-6b1ad26ad2b3fb4def18443b",
@@ -24,33 +51,6 @@
     "publishedAt": "2026-12-10T17:26:43Z",
     "source": {
       "name": "N-tv.de"
-    }
-  },
-  {
-    "title": "Erstmals knackt ein Bundesliga-Star die 200-Millionen-Marke",
-    "description": "Der FC Bayern hat momentan wenig Grund zur Freude. Sein Kader verliert insgesamt an Marktwert. Ein Spieler allerdings stößt in Sphären von Stars wie Mbappé und Haaland vor.",
-    "url": "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b1a5d0efea5b9236a197dcb/fc-bayern-erster-star-der-bundesliga-knackt-die-200-millionen-marke.html",
-    "publishedAt": "2026-12-10T12:00:16Z",
-    "source": {
-      "name": "DIE WELT"
-    }
-  },
-  {
-    "title": "Erstmals knackt ein Bundesliga-Star die 200-Millionen-Marke",
-    "description": "Der FC Bayern hat momentan wenig Grund zur Freude. Sein Kader verliert insgesamt an Marktwert. Ein Spieler allerdings stößt in Sphären von Stars wie Mbappé und Haaland vor.",
-    "url": "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b1a5d0efea5b9236a197dcb/fc-bayern-neue-marktwerte-erster-star-der-bundesliga-knackt-die-200-millionen-marke.html",
-    "publishedAt": "2026-12-10T12:00:16Z",
-    "source": {
-      "name": "DIE WELT"
-    }
-  },
-  {
-    "title": "Bus fährt plötzlich los - Real vergisst seinen Abwehr-Star!",
-    "description": "Nach dem 4:2-Sieg bei Arsenal vergisst Real Madrid einen seiner Stars.",
-    "url": "https://www.bild.de/sport/fussball/bus-faehrt-ploetzlich-los-real-vergisst-seinen-abwehr-star-6b1a7e741a299695ab240e60",
-    "publishedAt": "2026-12-10T10:48:34Z",
-    "source": {
-      "name": "Bild"
     }
   }
 ]
