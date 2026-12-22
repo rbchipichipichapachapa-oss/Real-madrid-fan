@@ -1,5 +1,41 @@
 [
   {
+    "title": "Das plant Leipzig - Die Wahrheit über einen Nusa-Wechsel",
+    "description": "Arsenal drängt auf Leipzigs Offensivtalent, doch RB schließt einen Wintertransfer aus.",
+    "url": "https://www.bild.de/sport/fussball/das-plant-rb-leipzig-die-wahrheit-ueber-einen-wechsel-von-antonio-nusa-6b251e0827544939c2f0e131",
+    "publishedAt": "2026-12-21T11:31:28Z",
+    "source": {
+      "name": "Bild"
+    }
+  },
+  {
+    "title": "Vinicius nur auf der Bank: Mourinho trifft Entscheidung, die ihm \"im Herzen weh tut\"",
+    "description": "Die große Belastung im Weltfußball geht auch nicht an den Besten vorbei: Bei Real Madrid sitzt Vinicius Jr. auf der Bank und muss die Häme des Publikums aushalten. Sein Trainer verteidigt ihn.",
+    "url": "https://www.n-tv.de/sport/fussball/Mourinho-trifft-Entscheidung-die-ihm-im-Herzen-weh-tut-id31667350.html",
+    "publishedAt": "2026-12-21T09:15:54Z",
+    "source": {
+      "name": "N-tv.de"
+    }
+  },
+  {
+    "title": "Vini Jr. von Fans provoziert, Real-Betreuer muss ihn stoppen",
+    "description": "Vinicius beendet 2026 als Real-Ersatzspieler. Mourinho leidet mit seinem Star - nach Provokationen gibt es Ärger an der Seitenlinie um den Brasilianer.",
+    "url": "https://www.focus.de/sport/fussball/vini-jr-von-fans-provoziert-real-betreuer-muss-ihn-stoppen_070efa1c-29d2-464e-a7ad-ce3fa3606523.html",
+    "publishedAt": "2026-12-21T07:28:00Z",
+    "source": {
+      "name": "Focus"
+    }
+  },
+  {
+    "title": "David Affengruber: „Ich muss Stürmern auf die Nerven gehen“ [premium]",
+    "description": "David Affengruber wagte im Sommer 2024 einen Neustart in Spaniens zweiter Liga. Heute spielt er beim FC Fulham in der besten Liga der Welt. Ein „Presse“-Interview über ungewöhnliche Karrierewege, Zweikämpfe mit Erling Haaland und Vergleiche mit Franz Beckenba…",
+    "url": "https://www.diepresse.com/41565211/david-affengruber-ich-muss-stuermern-auf-die-nerven-gehen",
+    "publishedAt": "2026-12-21T04:52:43Z",
+    "source": {
+      "name": "Diepresse.com"
+    }
+  },
+  {
     "title": "Verknallter als beim FC Bayern?: Hansi Flick gibt große Liebeserklärung ab",
     "description": "Er ist verliebt: Hansi Flick schwärmt nach einem schwierigen Sieg des FC Barcelona in der spanischen Liga. Möglicherweise gefällt es ihm bei den Katalanen besser als einst beim FC Bayern.",
     "url": "https://www.n-tv.de/sport/fussball/Hansi-Flick-gibt-grosse-Liebeserklaerung-ab-id31665249.html",
@@ -15,42 +51,6 @@
     "publishedAt": "2026-12-19T22:56:56Z",
     "source": {
       "name": "Der Tagesspiegel"
-    }
-  },
-  {
-    "title": "Raphina führt Barcelona mit frühem Doppelpack zu Sieg",
-    "description": null,
-    "url": "https://sport.orf.at/stories/3166491/",
-    "publishedAt": "2026-12-19T22:26:29Z",
-    "source": {
-      "name": "Sport.orf.at"
-    }
-  },
-  {
-    "title": "Nichts für schwache Nerven! - Horror-Verletzung bei Milan-Star",
-    "description": "Diese Bilder sind schockierend! Ein Milan-Star zieht sich beim 1:1 gegen Como eine Horror-Verletzung zu. Die Bilder sind nichts für schwache Nerven ...",
-    "url": "https://www.bild.de/sport/fussball/serie-a-mailand-star-erleidet-horror-verletzung-6b26f02a8046f03a1d38dddc",
-    "publishedAt": "2026-12-19T21:41:51Z",
-    "source": {
-      "name": "Bild"
-    }
-  },
-  {
-    "title": "Aus einem ganz bestimmten Grund - Ex-Bayern-Star rät Olise: „Lieber zu PSG als zu Real“",
-    "description": "Beim 2:0-Sieg gegen Werder Bremen spielte Bayerns Michael Olise (24) mit großen Schmerzen, stellte sich in den Dienst der Mannschaft.",
-    "url": "https://www.bild.de/sport/fussball/ex-bayern-star-papin-raet-michael-olise-lieber-zu-psg-als-zu-real-6b267b5d89d0d0b69e5ae99a",
-    "publishedAt": "2026-12-19T13:52:20Z",
-    "source": {
-      "name": "Bild"
-    }
-  },
-  {
-    "title": "Sportsimulation im Test: \"Football Manager 27\" ist die \"EA FC\"-Alternative für Fußballnerds",
-    "description": "Wer Interesse an einer realistischen Karrieresimulation mit Tiefgang hat, ist von \"EA Sports FC\" oft enttäuscht. Als Alternative winkt der \"Football Manager 27\". Der ist klobig und liegt technisch weit hinter der Konkurrenz zurück. Doch dafür sind die taktisc…",
-    "url": "https://www.n-tv.de/technik/Football-Manager-27-im-Test-Die-notwendige-Alternative-zu-EA-Sports-FC-id31641339.html",
-    "publishedAt": "2026-12-19T09:56:01Z",
-    "source": {
-      "name": "N-tv.de"
     }
   }
 ]
